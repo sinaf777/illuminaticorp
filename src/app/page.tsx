@@ -30,7 +30,7 @@ import { Label } from '@/components/ui/label'
 import { Progress } from '@/components/ui/progress'
 import { Separator } from '@/components/ui/separator'
 
-const DEMO_MEMBER_ID = '219666'
+const DEMO_MEMBER_ID = '051061'
 
 type StepStatus = 'done' | 'current' | 'upcoming'
 
@@ -56,7 +56,7 @@ const ONBOARDING_STEPS: OnboardingStep[] = [
   },
   {
     title: 'Membership registration',
-    description: '250 dollar payment required but 50% 125  dollar will be covered by the orginization .',
+    description: '13,400 registration fee payment required.',
     status: 'current',
     weight: 26,
   },
@@ -71,14 +71,15 @@ const ONBOARDING_STEPS: OnboardingStep[] = [
 
 const MEMBER = {
   id: DEMO_MEMBER_ID,
-  name: 'Dessalegn Aemiro Yigzaw',
-  initials: 'DA',
+  name: 'Tsegaye Abebaw',
+  initials: 'TA',
   avatar: '/profile.png',
-  age: 30,
+  birthYear: 1967,
+  age: 59,
   region: 'Amhara Region Injibara ',
   country: 'Ethiopia',
   occupation: 'Private',
-  registeredOn: '6 November 2026',
+  registeredOn: '8 December 2026',
 }
 
 const COMPLETED_STEPS = ONBOARDING_STEPS.filter((s) => s.status === 'done')
@@ -289,7 +290,7 @@ function DashboardView({ onSignOut }: { onSignOut: () => void }) {
               <Separator />
 
               <div className="grid grid-cols-2 gap-2.5">
-                <BioField label="Age" value={`${MEMBER.age} years`} />
+                <BioField label="Age" value={`${MEMBER.age} years (${MEMBER.birthYear})`} />
                 <BioField label="Occupation" value={MEMBER.occupation} />
                 <BioField label="Region" value={MEMBER.region} />
                 <BioField label="Country" value={MEMBER.country} />
