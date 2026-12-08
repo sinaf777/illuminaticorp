@@ -76,7 +76,7 @@ const MEMBER = {
   avatar: '/profile.png',
   birthYear: 1967,
   age: 59,
-  region: 'Amhara Region Injibara ',
+  region: 'Ethiopia ',
   country: 'Ethiopia',
   occupation: 'Private',
   registeredOn: '8 December 2026',
